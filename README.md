@@ -12,3 +12,9 @@
 
 ## Round 22 — Smart import
 In an existing campaign, open Subjects or Files and select PDFs in Smart Import. Reads first five pages locally using PDF.js CDN, counts all pages, infers metadata with rules, and previews editable results. Unknown subjects require confirmation; no OCR or AI API. Existing subject page totals increase by newly imported chapter pages; rebuild plan explicitly. Difficulty defaults to 2, exam dates remain unset. Browser and real PDF tests pending.
+
+Round 25: select study mode in Plan, rebuild after changing mode, record pages and learning time for adaptive estimates.
+
+
+## Round 26
+PDF-first campaign creation without mandatory subject names. Unknown readable PDFs can be saved under an unclassified subject. Review classification before relying on the plan. Browser/iPad test pending.

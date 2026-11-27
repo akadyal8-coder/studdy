@@ -96,3 +96,15 @@ Removed paid API backend and configuration; ChatGPT manual workflow, flashcard J
 Upload PDFs in Files, choose subject and lecture category. PDF.js loads from a pinned CDN; PDF bytes are processed locally. Confirm subject total updates; rebuild plan manually. Browser integration not tested.
 
 Round 22: added rule-based multi-subject PDF import, metadata preview, numeric chapter ordering, local file linkage, and explicit approval. Syntax and manifest checks passed. Real PDF/browser tests pending; no OCR, semantic difficulty, or automatic initial campaign setup.
+
+## 23 — Smart import feedback
+Default unknown subject to sole existing subject; subject suggestions, live input, visible saving status, retain unsaved rows, handle blocked database and aborted transactions. Syntax only; iPad verification pending.
+
+Round 24: derived chapter ranges, planned vs actual time, automatic smart-import replanning; browser not tested.
+
+## Round 25
+Deep default (10 min/page at medium difficulty), adaptive subject rate from recorded learning and memorization time, 12-hour cap, explicit capacity warnings, selectable study modes. Estimates are not AI predictions. Browser/iPad not tested.
+
+
+## Round 26
+PDF-first campaign creation without mandatory subject names. Unknown readable PDFs can be saved under an unclassified subject. Review classification before relying on the plan. Browser/iPad test pending.
